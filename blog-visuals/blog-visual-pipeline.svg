@@ -1,0 +1,92 @@
+<svg width="1100" height="240" viewBox="0 0 1100 240" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#94A3B8"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1100" height="240" fill="#F8FAFC" rx="14"/>
+
+  <!-- Title -->
+  <text x="550" y="34" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="15" font-weight="600" fill="#1E293B" letter-spacing="0.3">
+    Hermes Job Search Pipeline
+  </text>
+
+  <!-- Phase bands (subtle) -->
+  <rect x="42" y="52" width="298" height="106" rx="8" fill="#EFF6FF" opacity="0.5"/>
+  <rect x="348" y="52" width="558" height="106" rx="8" fill="#FFF7ED" opacity="0.5"/>
+  <rect x="914" y="52" width="148" height="106" rx="8" fill="#F0FDF4" opacity="0.5"/>
+
+  <!-- Phase labels -->
+  <text x="191" y="48" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="9" fill="#93C5FD" letter-spacing="1" font-weight="600">DISCOVERY</text>
+  <text x="627" y="48" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="9" fill="#FDBA74" letter-spacing="1" font-weight="600">PREPARATION</text>
+  <text x="988" y="48" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="9" fill="#86EFAC" letter-spacing="1" font-weight="600">APPLICATION</text>
+
+  <!-- STAGE 1: Discover -->
+  <rect x="50" y="62" width="128" height="88" rx="9" fill="#fff" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="114" y="91" text-anchor="middle" font-size="22">🔍</text>
+  <text x="114" y="112" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#1E40AF">Discover</text>
+  <text x="114" y="129" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="10" fill="#64748B">65+ ATS queries</text>
+
+  <!-- Arrow 1→2 -->
+  <line x1="178" y1="106" x2="194" y2="106" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- STAGE 2: Analyze -->
+  <rect x="198" y="62" width="128" height="88" rx="9" fill="#fff" stroke="#06B6D4" stroke-width="1.5"/>
+  <text x="262" y="91" text-anchor="middle" font-size="22">🧠</text>
+  <text x="262" y="112" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#0E7490">Analyze</text>
+  <text x="262" y="129" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="10" fill="#64748B">LLM scoring</text>
+
+  <!-- Arrow 2→3 -->
+  <line x1="326" y1="106" x2="350" y2="106" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- STAGE 3: Approve -->
+  <rect x="354" y="62" width="128" height="88" rx="9" fill="#fff" stroke="#10B981" stroke-width="1.5"/>
+  <text x="418" y="91" text-anchor="middle" font-size="22">✅</text>
+  <text x="418" y="112" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#065F46">Approve</text>
+  <text x="418" y="129" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="10" fill="#64748B">Human review</text>
+
+  <!-- Arrow 3→4 -->
+  <line x1="482" y1="106" x2="498" y2="106" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- STAGE 4: Tailor -->
+  <rect x="502" y="62" width="128" height="88" rx="9" fill="#fff" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="566" y="91" text-anchor="middle" font-size="22">📄</text>
+  <text x="566" y="110" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="600" fill="#92400E">Tailor Resume</text>
+  <text x="566" y="129" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="10" fill="#64748B">Claude Sonnet</text>
+
+  <!-- Arrow 4→5 -->
+  <line x1="630" y1="106" x2="646" y2="106" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- STAGE 5: Jobscan -->
+  <rect x="650" y="62" width="128" height="88" rx="9" fill="#fff" stroke="#8B5CF6" stroke-width="1.5"/>
+  <text x="714" y="91" text-anchor="middle" font-size="22">📊</text>
+  <text x="714" y="112" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#5B21B6">Jobscan</text>
+  <text x="714" y="129" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="10" fill="#64748B">ATS match score</text>
+
+  <!-- Arrow 5→6 -->
+  <line x1="778" y1="106" x2="794" y2="106" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- STAGE 6: Cover Letter -->
+  <rect x="798" y="62" width="128" height="88" rx="9" fill="#fff" stroke="#EC4899" stroke-width="1.5"/>
+  <text x="862" y="91" text-anchor="middle" font-size="22">✉️</text>
+  <text x="862" y="110" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="600" fill="#9D174D">Cover Letter</text>
+  <text x="862" y="129" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="10" fill="#64748B">AI-generated</text>
+
+  <!-- Arrow 6→7 -->
+  <line x1="926" y1="106" x2="942" y2="106" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- STAGE 7: Applied -->
+  <rect x="946" y="62" width="128" height="88" rx="9" fill="#fff" stroke="#059669" stroke-width="2"/>
+  <text x="1010" y="91" text-anchor="middle" font-size="22">🚀</text>
+  <text x="1010" y="112" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#064E3B">Applied</text>
+  <text x="1010" y="129" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="10" fill="#64748B">Drive + Sheet logged</text>
+
+  <!-- Footer note -->
+  <text x="550" y="215" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="10" fill="#94A3B8">
+    Human-in-the-loop at Approve stage · All AI calls routed via OpenRouter
+  </text>
+</svg>

@@ -1,0 +1,121 @@
+<svg width="900" height="490" viewBox="0 0 900 490" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#94A3B8"/>
+    </marker>
+    <marker id="arrblu" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#3B82F6"/>
+    </marker>
+    <marker id="arrpur" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#7C3AED"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="490" fill="#F8FAFC" rx="14"/>
+
+  <!-- Title -->
+  <text x="450" y="32" text-anchor="middle"
+        font-family="system-ui,-apple-system,sans-serif"
+        font-size="15" font-weight="600" fill="#1E293B" letter-spacing="0.3">
+    Hermes System Architecture
+  </text>
+
+  <!-- ── SCOTT (human) ── -->
+  <rect x="330" y="52" width="240" height="54" rx="27" fill="#fff" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="450" y="74" text-anchor="middle" font-size="18">👤</text>
+  <text x="450" y="93" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#374151">Scott</text>
+
+  <!-- Scott → Hermes line (dashed, bidirectional) -->
+  <line x1="370" y1="106" x2="210" y2="148" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrblu)"/>
+  <line x1="208" y1="148" x2="368" y2="106" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrblu)"/>
+  <text x="265" y="121" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="9" fill="#93C5FD" transform="rotate(-18, 265, 121)">Telegram</text>
+
+  <!-- Scott → Claude line (dashed, bidirectional) -->
+  <line x1="530" y1="106" x2="690" y2="148" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrpur)"/>
+  <line x1="688" y1="148" x2="528" y2="106" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrpur)"/>
+  <text x="638" y="121" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="9" fill="#C4B5FD" transform="rotate(18, 638, 121)">Desktop</text>
+
+  <!-- ── HERMES / LARGEMAN (Telegram bot) ── -->
+  <rect x="50" y="152" width="210" height="100" rx="10" fill="#fff" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="155" y="183" text-anchor="middle" font-size="22">🤖</text>
+  <text x="155" y="204" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#1E40AF">Hermes / Largeman</text>
+  <text x="155" y="221" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="10" fill="#64748B">Telegram bot · always-on agent</text>
+  <text x="155" y="238" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="10" fill="#64748B">Pipeline automation</text>
+
+  <!-- ── CLAUDE / COWORK ── -->
+  <rect x="640" y="152" width="210" height="100" rx="10" fill="#fff" stroke="#7C3AED" stroke-width="1.5"/>
+  <text x="745" y="183" text-anchor="middle" font-size="22">💡</text>
+  <text x="745" y="204" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#5B21B6">Claude / Cowork</text>
+  <text x="745" y="221" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="10" fill="#64748B">Desktop app · planning + specs</text>
+  <text x="745" y="238" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="10" fill="#64748B">Architecture decisions</text>
+
+  <!-- ── HONCHO (shared memory) ── -->
+  <rect x="295" y="152" width="310" height="100" rx="10" fill="#FAFAF9" stroke="#7C3AED" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="450" y="185" text-anchor="middle" font-size="20">🧠</text>
+  <text x="450" y="207" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#4C1D95">Honcho</text>
+  <text x="450" y="224" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="10" fill="#6D28D9">Shared memory · cross-agent context</text>
+  <text x="450" y="239" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="10" fill="#64748B">Hermes reads · Claude writes · all in sync</text>
+
+  <!-- Hermes → Honcho -->
+  <line x1="260" y1="202" x2="293" y2="202" stroke="#7C3AED" stroke-width="1.5" marker-end="url(#arrpur)"/>
+  <line x1="293" y1="208" x2="260" y2="208" stroke="#7C3AED" stroke-width="1.5" marker-end="url(#arrpur)"/>
+
+  <!-- Claude → Honcho -->
+  <line x1="640" y1="202" x2="607" y2="202" stroke="#7C3AED" stroke-width="1.5" marker-end="url(#arrpur)"/>
+  <line x1="607" y1="208" x2="640" y2="208" stroke="#7C3AED" stroke-width="1.5" marker-end="url(#arrpur)"/>
+
+  <!-- ── EXTERNAL SERVICES (bottom row) ── -->
+
+  <!-- Serper Search API -->
+  <rect x="30" y="335" width="140" height="60" rx="8" fill="#fff" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="100" y="360" text-anchor="middle" font-size="16">🔎</text>
+  <text x="100" y="378" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#374151">Serper Search</text>
+  <text x="100" y="391" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="9" fill="#64748B">Discovery queries</text>
+
+  <!-- OpenRouter -->
+  <rect x="195" y="335" width="155" height="60" rx="8" fill="#fff" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="272" y="360" text-anchor="middle" font-size="16">⚡</text>
+  <text x="272" y="378" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#374151">OpenRouter</text>
+  <text x="272" y="391" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="9" fill="#64748B">Multi-model AI gateway</text>
+
+  <!-- Jobscan -->
+  <rect x="375" y="335" width="150" height="60" rx="8" fill="#fff" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="450" y="360" text-anchor="middle" font-size="16">📊</text>
+  <text x="450" y="378" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#374151">Jobscan</text>
+  <text x="450" y="391" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="9" fill="#64748B">ATS match scoring</text>
+
+  <!-- Google Drive -->
+  <rect x="550" y="335" width="150" height="60" rx="8" fill="#fff" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="625" y="360" text-anchor="middle" font-size="16">📁</text>
+  <text x="625" y="378" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#374151">Google Drive</text>
+  <text x="625" y="391" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="9" fill="#64748B">Resume + cover letter storage</text>
+
+  <!-- Google Sheets -->
+  <rect x="725" y="335" width="145" height="60" rx="8" fill="#fff" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="797" y="360" text-anchor="middle" font-size="16">📋</text>
+  <text x="797" y="378" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#374151">Google Sheets</text>
+  <text x="797" y="391" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="9" fill="#64748B">Application tracking</text>
+
+  <!-- Hermes → external services -->
+  <line x1="100" y1="252" x2="100" y2="333" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#arr)"/>
+  <line x1="140" y1="252" x2="230" y2="333" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#arr)"/>
+  <line x1="155" y1="252" x2="420" y2="333" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#arr)"/>
+  <line x1="175" y1="252" x2="575" y2="333" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#arr)"/>
+  <line x1="200" y1="252" x2="760" y2="333" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#arr)"/>
+
+  <!-- Claude → OpenRouter -->
+  <line x1="690" y1="252" x2="340" y2="333" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#arr)"/>
+
+  <!-- Layer labels -->
+  <text x="16" y="298" font-family="system-ui,-apple-system,sans-serif" font-size="9" fill="#94A3B8" letter-spacing="1" font-weight="600">AGENT LAYER</text>
+  <line x1="16" y1="301" x2="884" y2="301" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="16" y="430" font-family="system-ui,-apple-system,sans-serif" font-size="9" fill="#94A3B8" letter-spacing="1" font-weight="600">SERVICES LAYER</text>
+  <line x1="16" y1="433" x2="884" y2="433" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Footer -->
+  <text x="450" y="462" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="10" fill="#94A3B8">
+    Hermes runs 24/7 · Claude/Cowork used for planning sessions · Honcho keeps both agents in sync
+  </text>
+</svg>
